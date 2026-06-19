@@ -65,3 +65,11 @@ with tab3:
     else:
         st.markdown("- **Lean Meats & Fish:** High in heme iron, which is very easily absorbed by your body.\n- **Eggs:** A great protein and blood-health breakfast choice.\n- **Dark Leafy Greens:** Always a great side pair with lunch or dinner.")
         st.markdown("👉 [Click Here to Open Your QR Code Image](https://qrserver.com)")
+st.markdown("### 💬 Gemini's Health Analysis:")
+                    st.write(response.text)
+                    
+                except Exception as e:
+                    st.error(f"Failed to connect to Gemini. Error details: {e}")
+
+# PASTE YOUR NEW LINK HERE ON THE VERY LAST LINE:
+st.markdown("[Click Here to Open Your QR Code Image](https://qrserver.com)")
