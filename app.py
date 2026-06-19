@@ -64,3 +64,4 @@ with tab3:
         st.markdown("- **Spinach & Lentils:** Fantastic source of plant-based iron.\n- **Citrus Fruits:** Oranges and lemons significantly help your body absorb plant iron!\n- **Nuts & Seeds:** Pumpkin seeds and almonds make excellent healthy snacks.")
     else:
         st.markdown("- **Lean Meats & Fish:** High in heme iron, which is very easily absorbed by your body.\n- **Eggs:** A great protein and blood-health breakfast choice.\n- **Dark Leafy Greens:** Always a great side pair with lunch or dinner.")
+        st.markdown("👉 [Click Here to Open Your QR Code Image](https://qrserver.com)")
